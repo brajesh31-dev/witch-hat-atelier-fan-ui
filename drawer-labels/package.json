@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-drawer-labels",
+  "version": "0.1.0",
+  "description": "Allocate fictional drawing tools to unique labeled drawers and release a drawer when needed.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "drawer-labels.css",
+    "drawer-labels.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "drawer-labels"
+  }
+}
