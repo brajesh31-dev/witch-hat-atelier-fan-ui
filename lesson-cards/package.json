@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-lesson-cards",
+  "version": "0.1.0",
+  "description": "Reorder fictional atelier lesson cards with move controls, track completed lessons and restore the initial order.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lesson-cards.css",
+    "lesson-cards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "lesson-cards"
+  }
+}
