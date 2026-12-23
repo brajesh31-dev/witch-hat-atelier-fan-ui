@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-flower-match",
+  "version": "0.1.0",
+  "description": "Reveal two decorative flower cards, match four pairs and hide unmatched cards.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-match.css",
+    "flower-match.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "flower-match"
+  }
+}
