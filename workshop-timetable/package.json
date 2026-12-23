@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-workshop-timetable",
+  "version": "0.1.0",
+  "description": "Book fictional workshop spaces at fixed times, prevent duplicate reservations and remove sessions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "workshop-timetable.css",
+    "workshop-timetable.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "workshop-timetable"
+  }
+}
