@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-paper-petals",
+  "version": "0.1.0",
+  "description": "Construct a purely decorative fold pattern from adjustable petal count and size.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-petals.css",
+    "paper-petals.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "paper-petals"
+  }
+}
