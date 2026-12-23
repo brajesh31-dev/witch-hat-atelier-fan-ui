@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-project-stages",
+  "version": "0.1.0",
+  "description": "Advance fictional craft projects through sketch, ink and finished stages; undo the last transition.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "project-stages.css",
+    "project-stages.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "project-stages"
+  }
+}
