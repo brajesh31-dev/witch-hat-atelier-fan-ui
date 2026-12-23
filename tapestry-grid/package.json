@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-tapestry-grid",
+  "version": "0.1.0",
+  "description": "Toggle individual tapestry stitch cells and compare the resulting row and column counts.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tapestry-grid.css",
+    "tapestry-grid.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "tapestry-grid"
+  }
+}
