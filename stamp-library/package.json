@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-stamp-library",
+  "version": "0.1.0",
+  "description": "Search fictional decorative stamp designs by motif and sort them by name or shape count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stamp-library.css",
+    "stamp-library.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "stamp-library"
+  }
+}
