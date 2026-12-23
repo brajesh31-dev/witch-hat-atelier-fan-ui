@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-flower-repeat",
+  "version": "0.1.0",
+  "description": "Generate a decorative repeating flower motif in a grid with adjustable rows, columns and color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-repeat.css",
+    "flower-repeat.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "flower-repeat"
+  }
+}
