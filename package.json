@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/witch-hat-atelier-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional ink and parchment atelier components inspired by Witch Hat Atelier, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "design-stamps",
+    "ink-tray",
+    "ink-blend",
+    "border-drawing",
+    "paper-strip",
+    "stamp-library",
+    "cloth-swatches",
+    "star-rosette",
+    "flower-repeat",
+    "window-mosaic",
+    "compass-art",
+    "paper-petals",
+    "tapestry-grid",
+    "lesson-cards",
+    "supply-ledger",
+    "project-stages",
+    "drawer-labels",
+    "atelier-note",
+    "workshop-timetable",
+    "tile-layout",
+    "paper-maze",
+    "shape-turn",
+    "flower-match",
+    "star-chart",
+    "story-sequence"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "ink-atelier",
+    "studio-tools",
+    "decorative-puzzles",
+    "accessibility"
+  ]
+}
