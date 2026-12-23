@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-supply-ledger",
+  "version": "0.1.0",
+  "description": "Track fictional craft points against a 60-point allowance, reject excess spending and undo transactions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "supply-ledger.css",
+    "supply-ledger.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "supply-ledger"
+  }
+}
