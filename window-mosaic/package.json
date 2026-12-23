@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-window-mosaic",
+  "version": "0.1.0",
+  "description": "Paint a decorative geometric window grid; optionally mirror a stroke and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "window-mosaic.css",
+    "window-mosaic.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "window-mosaic"
+  }
+}
