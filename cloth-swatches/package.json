@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-cloth-swatches",
+  "version": "0.1.0",
+  "description": "Compose a virtual textile swatch with adjustable plaid stripe width, color and orientation.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "cloth-swatches.css",
+    "cloth-swatches.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "cloth-swatches"
+  }
+}
