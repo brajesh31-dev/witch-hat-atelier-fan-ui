@@ -1,0 +1,3 @@
+# Witch Hat Atelier visual language
+
+Ink, warm parchment, muted forest teal, ochre and vermilion form an illustrated atelier sketchbook with ornate borders and tactile print patterns. Each chapter includes original fan-inspired art and a live local model; the first directly places, moves and swaps illustrated design cards. Fictional decorative art only; no real spells, hazardous instructions, personal records or external actions. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
