@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-atelier-note",
+  "version": "0.1.0",
+  "description": "Compose a friendly fictional atelier note with live preview, and download it as plain text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "atelier-note.css",
+    "atelier-note.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui.git",
+    "directory": "atelier-note"
+  }
+}
