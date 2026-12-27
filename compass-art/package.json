@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-compass-art",
   "version": "0.1.0",
   "description": "Draw purely decorative concentric circles and radial lines with an adjustable count and rotation.",
