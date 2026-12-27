@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "star-rosette",
+  "sourceSha256": "8c62ff594832e6e1bdb98b8d4dcdfb83334e7b9eb740b92ee64ca7361a6b2cd0",
+  "scenario": "Native point count and inner radius rebuild ornamental SVG with twice outer point count vertices and backing circle. Inner radius changes shape not count. Pure decorative geometry, no actual star data, navigation or construction.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 POINTS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#inner",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 POINTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 POINTS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
