@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-petals",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "paper-petals.js",
+    "style": "paper-petals.css",
+    "art": "assets/paper-petals.webp",
+    "sha256": {
+      "index.html": "9696022bfdfa1ecc96793857b1952b86523f7f69438b112ab8f8b22e20fda4f8",
+      "paper-petals.js": "f40428a03373f0f1a6c6cf7bfafbdd0e5edcb405562aa5ee4af03a5faa975b01",
+      "paper-petals.css": "9ebe9fc1474390579a580e2f0665f38453afc00c9cc7f84fedbb011e9ac7275a",
+      "assets/paper-petals.webp": "635bf9343d6d8f6700baede85867c17aa2cad5b445c2ec80b654dc16c934f6dc"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-paper-petals",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "3",
+        "max": "12"
+      }
+    },
+    {
+      "selector": "#length",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "length",
+        "type": "range",
+        "min": "30",
+        "max": "100"
+      }
+    },
+    {
+      "selector": "#alternate",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "alternate",
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#petals",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "petals",
+        "aria-label": "Decorative paper petals"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native petal count/length and alternate checkbox rebuild decorative paths plus center circle, alt color parity only. Summary petal count, not center. No actual botanical identification, paper-folding procedure, equipment or export."
+}
