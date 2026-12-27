@@ -1,5 +1,40 @@
 # Cloth Swatches
 
+![Existing authorized source illustration](assets/cloth-swatches.webp)
+
 Compose a virtual textile swatch with adjustable plaid stripe width, color and orientation.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional decorative art only.
+[API](API.md) · [USAGE](USAGE.md) · [ACCESSIBILITY](ACCESSIBILITY.md) · [INTEGRATION](INTEGRATION.md) · [DESIGN-TOKENS](DESIGN-TOKENS.md) · [DATA-CONTRACT](DATA-CONTRACT.md) · [TROUBLESHOOTING](TROUBLESHOOTING.md) · [TESTING](TESTING.md)
+
+## Actual interaction
+
+Native width, exact color and orientation values build repeating CSS stripe gradient with equal colored/paper bands, text width independent orientation. Not physical cloth production, material chemistry or actual product.
+
+Decorative CSS stripes only.
+
+Open [index.html](index.html) or serve authorized source. Deferred [classic script](cloth-swatches.js) uses document-wide native selectors. No runtime dependencies, exported API, custom element, persistence or network. Reload restores state.
+
+## Native selectors and outputs
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#width` | `HTMLInputElement` | type=range, min=4, max=28 |
+| `#color` | `HTMLSelectElement` |  |
+| `#direction` | `HTMLSelectElement` |  |
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#cloth` | `HTMLDivElement` |  |
+| `#summary` | `HTMLSpanElement` |  |
+
+## Distribution and rights
+
+Proposed strict v0.1.0 exact original JS/CSS plus software license/metadata only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized markup required; actual publication pending; public npm deferred.
+
+Only after verified actual publication, visibility and authentication:
+
+```sh
+npm install @brajesh31-dev/atelier-cloth-swatches@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Original generated fan-inspired illustration; unofficial project not endorsed by rights holders. MIT covers original software, not anime IP or separate art. [LICENSE](LICENSE) · [repository README](../README.md). Fictional ornamental paper/ink models only.
