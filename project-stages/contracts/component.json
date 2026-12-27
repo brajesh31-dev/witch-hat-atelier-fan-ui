@@ -1,0 +1,45 @@
+{
+  "component": "project-stages",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-project-stages",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "columns"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: revert most recent stage change",
+    "reset": "click: restore initial stages"
+  },
+  "runtime": "project-stages.js",
+  "illustration": "assets/project-stages.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
