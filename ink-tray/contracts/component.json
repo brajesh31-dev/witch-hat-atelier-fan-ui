@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "ink-tray",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "ink-tray.js",
+    "style": "ink-tray.css",
+    "art": "assets/ink-tray.webp",
+    "sha256": {
+      "index.html": "fb0ab2ab1cf258617bd595f259fc4f8247078d70b51715f5ee21722c8c736d91",
+      "ink-tray.js": "7b772c17802a6f34a99af3ece81610f23ff6bd63c2bcdfd0a29e2fa651c152e6",
+      "ink-tray.css": "c9d9d3793527eabb712ba484e12d3f75ea2df2310cc7546d0ec1347559bf87e7",
+      "assets/ink-tray.webp": "2b05ea26344141724769753ae9407d98d8a6fee8f6eb9e0413b914da7e4e40bc"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-ink-tray",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#ink",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "ink"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#remove",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "remove"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tray",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Eight fixed display slots; Add appends selected fictional color name, repeated shades allowed. Remove pops latest only, disabled empty; Add disabled at eight; Clear resets. No real chemistry, ink recipes, purchase or export."
+}
