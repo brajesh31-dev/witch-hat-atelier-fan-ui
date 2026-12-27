@@ -1,0 +1,66 @@
+{
+  "component": "paper-maze",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-paper-maze",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "up": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "down": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "left": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "right": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "maze": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "moves": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "up": "click: attempt upward paper move",
+    "down": "click: attempt downward paper move",
+    "left": "click: attempt leftward paper move",
+    "right": "click: attempt rightward paper move",
+    "reset": "click: restore start and count"
+  },
+  "runtime": "paper-maze.js",
+  "illustration": "assets/paper-maze.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
