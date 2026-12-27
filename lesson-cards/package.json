@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-lesson-cards",
   "version": "0.1.0",
   "description": "Reorder fictional atelier lesson cards with move controls, track completed lessons and restore the initial order.",
