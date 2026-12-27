@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "cloth-swatches",
+  "sourceSha256": "1c4e8293e9d0fc6a06adc912b842783ad11248d3f91fe313f319703a07cee20c",
+  "scenario": "Native width, exact color and orientation values build repeating CSS stripe gradient with equal colored/paper bands, text width independent orientation. Not physical cloth production, material chemistry or actual product.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 PX STRIPES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20 PX STRIPES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#direction",
+        "value": "45"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20 PX STRIPES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#bb503d"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20 PX STRIPES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
