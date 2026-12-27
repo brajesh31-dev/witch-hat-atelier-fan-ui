@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "design-stamps",
+  "sourceSha256": "522f618b93d10235a6eb2a100e28b1dc0a3028b5eb1006151f97639b9b598ec0",
+  "scenario": "Four fixed named illustrated stamp IDs, initial first plate slot occupied and second stamp selected. Place same slot no-op. Existing selected stamp moves by swapping target occupant back to its old slot; new selected stamp replaces target and displaced stamp no longer placed. Accepted moves and Clear snapshot array; Undo restores slot map only, not selected palette. Held named runtime and CSS fixed WebP. No real people or craft instructions.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/4 PLACED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#page button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#page button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 PLACED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 PLACED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
