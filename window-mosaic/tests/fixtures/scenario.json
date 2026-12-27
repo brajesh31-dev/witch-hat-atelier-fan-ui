@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "window-mosaic",
+  "sourceSha256": "7444bb956c662007364490622c1dc38743a721abef2f670970af2261a7f957e9",
+  "scenario": "Twenty panes start cream. Every click snapshots array and writes selected ink; Mirror reflects horizontally within row, center column writes same pane only. Toggle applies future strokes, does not transform existing. Clear snapshots then empties, Undo restores previous incl Clear. No real glasswork or manufacture.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 COLORED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pane 3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 COLORED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pane 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COLORED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 COLORED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COLORED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#mirror",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 COLORED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pane 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 COLORED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
