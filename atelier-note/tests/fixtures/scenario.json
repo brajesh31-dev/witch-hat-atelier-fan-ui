@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "atelier-note",
+  "scenario": "Source-specific Atelier Note native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#to",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#message",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#from",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#recipient",
+        "value": "Sample A"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#to",
+          "expected": "Dear Sample A,"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sender",
+        "value": "Sample B"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#from",
+          "expected": "From Sample B"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#message",
+          "expected": "Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#message",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
