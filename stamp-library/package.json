@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-stamp-library",
   "version": "0.1.0",
   "description": "Search fictional decorative stamp designs by motif and sort them by name or shape count.",
