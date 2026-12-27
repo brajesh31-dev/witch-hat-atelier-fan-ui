@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "stamp-library",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "stamp-library.js",
+    "style": "stamp-library.css",
+    "art": "assets/stamp-library.webp",
+    "sha256": {
+      "index.html": "a64ba69e25a92063280f42ec1c8f1057e090ecf8734552651a77337556e2bdd8",
+      "stamp-library.js": "c0e9a0fb6a9cc74d385af69bd6878c3702c3e2893c79522b8794b5d3cd3a6f40",
+      "stamp-library.css": "fd7126c23ff0b26a29ea2150cd19b764f33a4a5bfa31f7e6c16c2f254c9635c6",
+      "assets/stamp-library.webp": "1f623d539cfcff3b7e164a557f54d0031a0958b412682ffb913526c93874628c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-stamp-library",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stamps",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stamps",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed decorative tuples; lowercase untrimmed query matches title only, sort locale title or ascending shape count. Original list unchanged, zero results valid. No actual library, credentials, stamps or export."
+}
