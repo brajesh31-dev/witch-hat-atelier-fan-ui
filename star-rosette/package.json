@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-star-rosette",
   "version": "0.1.0",
   "description": "Draw a purely decorative symmetrical rosette with adjustable point count and radius.",
