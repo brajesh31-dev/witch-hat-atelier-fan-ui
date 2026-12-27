@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "border-drawing",
+  "sourceSha256": "62075753de70dd8cd7e1a1ce119c5d23b917a5aeb741e7e17128b22b12a24d77",
+  "scenario": "Native repeat count n, motif and ink rebuild decorative rectangular perimeter with n motifs across top/bottom, n−2 on each side; total 4n−4, no duplicated corner positions. Decorative visual only, no physical production/design specification.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "16 MOTIFS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "◆"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 MOTIFS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "36 MOTIFS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
