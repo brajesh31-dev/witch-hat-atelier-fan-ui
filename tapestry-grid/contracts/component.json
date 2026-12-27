@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "tapestry-grid",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "tapestry-grid.js",
+    "style": "tapestry-grid.css",
+    "art": "assets/tapestry-grid.webp",
+    "sha256": {
+      "index.html": "6d67ff603f99f507624344b5a62c34f07d3aa6726f8a2efe58daa96df11cd8e2",
+      "tapestry-grid.js": "6953756a04d29d339d77bb892d0b801c8f4c9cf1161c275c445e6d675d33e581",
+      "tapestry-grid.css": "a8c2e91f970203c8d01bacea5f4935ec4917483807c5ae00033ac71c97bd9fc6",
+      "assets/tapestry-grid.webp": "b3d6e30d8538a42df38ab6d1d54b099a73ab7e9d4caedb67f5dd2acd9071a733"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-tapestry-grid",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#tapestry",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tapestry",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tapestry",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tapestry",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#counts",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "counts",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Twenty-five boolean decorative cells; click toggles one, computes each row/column total and total stitches. Clear resets, no undo or export. No actual textile, equipment or crafting procedures."
+}
