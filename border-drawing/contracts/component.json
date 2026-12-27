@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "component": "border-drawing",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "border-drawing.js",
+    "style": "border-drawing.css",
+    "art": "assets/border-drawing.webp",
+    "sha256": {
+      "index.html": "cad61ab50ae5f8b14b9c8240fdced7b9c8f79f2f68512e33861bae8b80e0a3f1",
+      "border-drawing.js": "62075753de70dd8cd7e1a1ce119c5d23b917a5aeb741e7e17128b22b12a24d77",
+      "border-drawing.css": "346111f5563b3fd3f79bfcd5258a76de59e829ddef0d4b92d43acc1bd222317b",
+      "assets/border-drawing.webp": "2375b658f96f1c0fafe7b619fdd991e4ad4b4a11e336f896dcfd48e8ca4e068a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-border-drawing",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#motif",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "motif"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "3",
+        "max": "10"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#border-art",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 300 210",
+        "id": "border-art",
+        "aria-label": "Decorative page frame"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native repeat count n, motif and ink rebuild decorative rectangular perimeter with n motifs across top/bottom, n−2 on each side; total 4n−4, no duplicated corner positions. Decorative visual only, no physical production/design specification."
+}
