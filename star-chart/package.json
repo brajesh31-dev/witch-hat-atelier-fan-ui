@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-star-chart",
   "version": "0.1.0",
   "description": "Connect decorative stars on a fictional star chart; prevent duplicate lines and undo the last connection.",
