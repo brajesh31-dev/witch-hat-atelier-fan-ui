@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-ink-blend",
   "version": "0.1.0",
   "description": "Blend two digital ink colors in adjustable proportions; preview the computed RGB color and copy its hexadecimal value.",
