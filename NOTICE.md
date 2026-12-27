@@ -1,0 +1,5 @@
+# Original software and artwork rights
+
+Witch Hat Atelier fan UI independent unofficial collection, not affiliated with or endorsed by anime rights holders. MIT covers original software only, not original generated fan-inspired art, names, marks or underlying property. Preserve all26 original source artwork references; source/gallery art distinct from software redistribution.
+
+Proposed strict v0.1.0 24 eligible generic original JS/CSS plus umbrella, approved code docs/license/metadata. Design Stamps held named runtime/fixed CSS artwork. Atelier Note generic host input neutral, no fixed name data in candidate. No rewrite for eligibility. Strict includes no HTML, all original/neutral replacement art, examples, new source declarations, protected name values, media/audio/tooling/dependencies. Host independently clears presentation. Local source archives are not publication rights; public npm staging deferred, no new availability asserted. Decorative graphics only, no actual magic, weapon engineering, navigation/targeting, health/finance, workshop bookings, records, messages or downloads. [Packages](docs/PACKAGES.md), [Security](SECURITY.md).
