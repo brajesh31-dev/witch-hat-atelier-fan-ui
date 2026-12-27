@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "compass-art",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "compass-art.js",
+    "style": "compass-art.css",
+    "art": "assets/compass-art.webp",
+    "sha256": {
+      "index.html": "c2406015f78c4b1ddf9bb0f34247280c78941fc9f0e209610fc916a72b34ce74",
+      "compass-art.js": "f3114a0aa1ee4445f4e54809975a62eb982cde0a43cfcad426e7d886c3592711",
+      "compass-art.css": "fd7126c23ff0b26a29ea2150cd19b764f33a4a5bfa31f7e6c16c2f254c9635c6",
+      "assets/compass-art.webp": "e1a3acf0187787edef3c93c69153e5bebf67ad4f2fdf33d3c28e42875bb3f1f8"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-compass-art",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#circles",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "circles",
+        "type": "range",
+        "min": "1",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#lines",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "lines",
+        "type": "range",
+        "min": "3",
+        "max": "16"
+      }
+    },
+    {
+      "selector": "#rotate",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rotate",
+        "type": "range",
+        "min": "0",
+        "max": "180"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#compass",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "compass",
+        "aria-label": "Decorative geometry"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native circle count/radial line count/rotation rebuild purely decorative concentric circles and radial lines. Summary exact counts, rotation affects illustration only. No compass reading, targeting, navigation, real instrument or engineering."
+}
