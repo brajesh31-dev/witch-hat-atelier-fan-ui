@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-window-mosaic",
   "version": "0.1.0",
   "description": "Paint a decorative geometric window grid; optionally mirror a stroke and undo.",
