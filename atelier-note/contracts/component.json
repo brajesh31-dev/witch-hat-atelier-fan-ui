@@ -1,0 +1,69 @@
+{
+  "component": "atelier-note",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-atelier-note",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "recipient": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "45"
+      },
+      "sourceDefaultPolicy": "host-supplied fictional preset omitted"
+    },
+    "body": {
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "200"
+      }
+    },
+    "sender": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "45"
+      },
+      "sourceDefaultPolicy": "host-supplied fictional preset omitted"
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "to": {
+      "tag": "h2",
+      "attributes": {}
+    },
+    "message": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "from": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "recipient": "input: update literal recipient",
+    "body": "input: mirror raw body",
+    "sender": "input: update literal sender",
+    "save": "click: existing local export; not executed"
+  },
+  "runtime": "atelier-note.js",
+  "illustration": "assets/atelier-note.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
