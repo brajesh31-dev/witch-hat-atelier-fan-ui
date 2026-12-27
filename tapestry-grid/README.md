@@ -1,5 +1,40 @@
 # Tapestry Grid
 
+![Existing authorized source illustration](assets/tapestry-grid.webp)
+
 Toggle individual tapestry stitch cells and compare the resulting row and column counts.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional decorative art only.
+[API](API.md) · [USAGE](USAGE.md) · [ACCESSIBILITY](ACCESSIBILITY.md) · [INTEGRATION](INTEGRATION.md) · [DESIGN-TOKENS](DESIGN-TOKENS.md) · [DATA-CONTRACT](DATA-CONTRACT.md) · [TROUBLESHOOTING](TROUBLESHOOTING.md) · [TESTING](TESTING.md)
+
+## Actual interaction
+
+Twenty-five boolean decorative cells; click toggles one, computes each row/column total and total stitches. Clear resets, no undo or export. No actual textile, equipment or crafting procedures.
+
+5×5 decorative mark grid plus row/column totals.
+
+Open [index.html](index.html) or serve authorized source. Deferred [classic script](tapestry-grid.js) uses document-wide native selectors. No runtime dependencies, exported API, custom element, persistence or network. Reload restores state.
+
+## Native selectors and outputs
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#tapestry` | `HTMLDivElement` |  |
+| `#reset` | `HTMLButtonElement` |  |
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#tapestry` | `HTMLDivElement` |  |
+| `#counts` | `HTMLDivElement` |  |
+| `#summary` | `HTMLSpanElement` |  |
+
+## Distribution and rights
+
+Proposed strict v0.1.0 exact original JS/CSS plus software license/metadata only. Excludes HTML, artwork, neutral substitutes, source-only types, examples, fixtures and media. Compatible authorized markup required; actual publication pending; public npm deferred.
+
+Only after verified actual publication, visibility and authentication:
+
+```sh
+npm install @brajesh31-dev/atelier-tapestry-grid@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Original generated fan-inspired illustration; unofficial project not endorsed by rights holders. MIT covers original software, not anime IP or separate art. [LICENSE](LICENSE) · [repository README](../README.md). Fictional ornamental paper/ink models only.
