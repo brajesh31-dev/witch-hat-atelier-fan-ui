@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-supply-ledger",
   "version": "0.1.0",
   "description": "Track fictional craft points against a 60-point allowance, reject excess spending and undo transactions.",
