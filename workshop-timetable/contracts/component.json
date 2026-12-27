@@ -1,0 +1,82 @@
+{
+  "component": "workshop-timetable",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-workshop-timetable",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "Decorative paper craft",
+        "maxlength": "45"
+      }
+    },
+    "room": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Window desk",
+          "label": "Window desk"
+        },
+        {
+          "value": "Garden desk",
+          "label": "Garden desk"
+        }
+      ]
+    },
+    "time": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "10:00",
+          "label": "10:00"
+        },
+        {
+          "value": "11:00",
+          "label": "11:00"
+        },
+        {
+          "value": "12:00",
+          "label": "12:00"
+        }
+      ]
+    },
+    "reserve": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sessions": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "name": "read trimmed toy title",
+    "room": "read fictional desk category",
+    "time": "read fictional time option",
+    "reserve": "click: add nonconflicting local sample"
+  },
+  "runtime": "workshop-timetable.js",
+  "illustration": "assets/workshop-timetable.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
