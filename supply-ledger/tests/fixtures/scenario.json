@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "component": "supply-ledger",
+  "scenario": "Source-specific Supply Ledger native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#balance",
+      "expected": "60 points remaining"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#item",
+        "value": "Paper item"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "60 points remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "48 points remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "49"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "48 points remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Invalid item or insufficient points"
+        },
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "48 points remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "48"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "48 points remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "0 points remaining"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "48 points remaining"
+        }
+      ]
+    }
+  ]
+}
