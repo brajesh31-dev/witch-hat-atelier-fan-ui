@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "shape-turn",
+  "scenario": "Source-specific Shape Turn native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 ALIGNED"
+    },
+    {
+      "kind": "count",
+      "selector": "#shapes button",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#shapes button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 ALIGNED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#shapes button:nth-child(3)",
+          "name": "aria-label",
+          "expected": "Shape 3 rotated 0 degrees"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#shapes button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 ALIGNED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#shapes button:nth-child(3)",
+          "name": "aria-label",
+          "expected": "Shape 3 rotated 90 degrees"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#shapes button:nth-child(3)",
+          "name": "aria-label",
+          "expected": "Shape 3 rotated 270 degrees"
+        }
+      ]
+    }
+  ]
+}
