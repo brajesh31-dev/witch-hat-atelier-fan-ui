@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-paper-maze",
   "version": "0.1.0",
   "description": "Guide a decorative paper marker through a tiny fictional maze, avoid blocked cells and count successful moves.",
