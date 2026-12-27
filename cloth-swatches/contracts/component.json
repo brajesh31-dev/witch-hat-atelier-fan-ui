@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "cloth-swatches",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "cloth-swatches.js",
+    "style": "cloth-swatches.css",
+    "art": "assets/cloth-swatches.webp",
+    "sha256": {
+      "index.html": "0f4ce088b2e7682763094a97c53151775644b26c6c42d8aa081a23283d9a66e3",
+      "cloth-swatches.js": "1c4e8293e9d0fc6a06adc912b842783ad11248d3f91fe313f319703a07cee20c",
+      "cloth-swatches.css": "ab9e471f35319ed5818874339ef75987c94ff70c60670fc471dd26cbc121016b",
+      "assets/cloth-swatches.webp": "3701ad931591ee55e44780d2b78cff0efd10ffb592de21de68d7ecf6ea90ab28"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-cloth-swatches",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#width",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "width",
+        "type": "range",
+        "min": "4",
+        "max": "28"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#direction",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "direction"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#cloth",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "cloth",
+        "class": "cloth"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native width, exact color and orientation values build repeating CSS stripe gradient with equal colored/paper bands, text width independent orientation. Not physical cloth production, material chemistry or actual product."
+}
