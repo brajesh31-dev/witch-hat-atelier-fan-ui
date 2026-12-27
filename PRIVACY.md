@@ -1,0 +1,7 @@
+# Fictional local atelier state
+
+Each source page is separate closure or input-derived model: design card placements, digital swatch tray/hex blend, border/grid/polygon motifs, paper-strip arithmetic, fixed stamp catalog, lesson completion/order, toy supply ledger/stages/drawers, note preview, synthetic slot keys, paper tile/maze/turn/matching/point-link/order puzzle. Reload/switching preview initializes document. No demonstrated shared persistence, service account, actual record or communication endpoint. Host/extensions and HTTP serving can observe data independently. Don't treat local demo as private vault.
+
+Use artificial values only, no real names, financial records, actual appointments, medical/health information, actual locations, credentials or private notes. Atelier Note generic host-owned recipient/body/sender preview and optional local plain-text definition; no actual downloads or outgoing communication performed. Ink Blend readonly hex field lets users copy manually; no clipboard API. Design Stamps original fixed art/named source runtime held; strict candidate no original/neutral art, HTML, examples/new declarations/media. Host owns compatible labels and cleared visuals.
+
+Compass Art and Star Chart symbolic ornamental shapes, paper maze local puzzle only, not real compass/geography/sky measurements, navigation, targeting, weapon engineering or hazardous procedures. No actual workshop, finances or project records. [Security](SECURITY.md), [Notice](NOTICE.md), [Architecture](docs/ARCHITECTURE.md).
