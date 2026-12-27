@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-shape-turn",
   "version": "0.1.0",
   "description": "Rotate colorful geometric paper tiles to align all arrows upwards, track progress, and reset.",
