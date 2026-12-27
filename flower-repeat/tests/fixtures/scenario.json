@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-repeat",
+  "sourceSha256": "a7cb272515cb6f630342e81a989be82312d0fc9c94e7e7810896ba91b63e49cd",
+  "scenario": "Rows and columns derive CSS grid and repeated flower symbols alternating by flat index; chosen ink all symbols. Summary rows×columns. No real botany, physical production or exports.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 FLOWERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rows",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 FLOWERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#bb503d"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 FLOWERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#cols",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 FLOWERS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
