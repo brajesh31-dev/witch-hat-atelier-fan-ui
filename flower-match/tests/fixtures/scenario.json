@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "component": "flower-match",
+  "scenario": "Source-specific Flower Match native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 MATCHED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#hide",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#matches button",
+      "expected": 8
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#matches button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#matches button:nth-child(6)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 MATCHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#matches button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#matches button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#matches button:disabled",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#hide"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#matches button:disabled",
+          "expected": 2
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 MATCHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 MATCHED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
