@@ -1,0 +1,45 @@
+{
+  "component": "flower-match",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-flower-match",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "hide": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "matches": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "hide": "click: clear unmatched reveals",
+    "reset": "click: reset fixed deck"
+  },
+  "runtime": "flower-match.js",
+  "illustration": "assets/flower-match.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
