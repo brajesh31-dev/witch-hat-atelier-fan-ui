@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "component": "ink-blend",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "ink-blend.js",
+    "style": "ink-blend.css",
+    "art": "assets/ink-blend.webp",
+    "sha256": {
+      "index.html": "a673c085e78c3964a80e42ba333c792efb607a95be9ecce15afe055ec2a36a76",
+      "ink-blend.js": "2a56f0bf98ad92ce32c5d2e375a7e6c670ad17cb79ef0d85a9d671fe4428454d",
+      "ink-blend.css": "e9f1e711083d592b63dc84b316512d804bca4507278d11e1e95b176ded5fa889",
+      "assets/ink-blend.webp": "cfd6e32e9993edeb2ee2134f7b8f550b2230726afcf03cdae83fa5cdc6fb794d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-ink-blend",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#first",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "first",
+        "type": "color"
+      }
+    },
+    {
+      "selector": "#second",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "second",
+        "type": "color"
+      }
+    },
+    {
+      "selector": "#ratio",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ratio",
+        "type": "range",
+        "min": "0",
+        "max": "100"
+      }
+    },
+    {
+      "selector": "#copy",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "copy",
+        "readonly": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#swatch",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "swatch",
+        "class": "swatch"
+      }
+    },
+    {
+      "selector": "#hex",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "hex",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native two RGB colors and ratio blend arithmetic channels rounded independently, ratio is second color fraction; summary shows complementary percentages. Calculated HEX readonly field mirrors output, no script clipboard action. No physical ink mixing, chemical recipe or actual export."
+}
