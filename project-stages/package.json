@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-project-stages",
   "version": "0.1.0",
   "description": "Advance fictional craft projects through sketch, ink and finished stages; undo the last transition.",
