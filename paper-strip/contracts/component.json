@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-strip",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "paper-strip.js",
+    "style": "paper-strip.css",
+    "art": "assets/paper-strip.webp",
+    "sha256": {
+      "index.html": "2339eca9eb3b05999e0a97c82596de2b2b16cba80732e7dfdf51f67733dd6024",
+      "paper-strip.js": "0c516a8d35b85cb4da9c56b3eb4966a607eb8c92f6af3b9c10fe6dbed135e66e",
+      "paper-strip.css": "5f5ad7b83b083121201b4331ece4a6208c4b93b091f0e466ad15b7bd45903b5a",
+      "assets/paper-strip.webp": "9cf8dabff024e67aef259673185bfacc966abdd99c847b54c6e31189e2dc6d3c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-paper-strip",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#length",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "length",
+        "type": "range",
+        "min": "20",
+        "max": "100"
+      }
+    },
+    {
+      "selector": "#strip",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "strip",
+        "type": "range",
+        "min": "5",
+        "max": "30"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#strips",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "strips",
+        "class": "strips"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "display"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native virtual sheet and strip lengths derive floor division and remainder. One span per full strip plus optional leftover, width ratios illustrative. If strip longer than sheet, zero strips and sheet remainder; exact division no leftover span. No real physical cutting/material/engineering instructions."
+}
