@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "window-mosaic",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "window-mosaic.js",
+    "style": "window-mosaic.css",
+    "art": "assets/window-mosaic.webp",
+    "sha256": {
+      "index.html": "022d982e293eff3ce827b7e3fa48370c9a547356ab9e050769ca6023e22492f9",
+      "window-mosaic.js": "7444bb956c662007364490622c1dc38743a721abef2f670970af2261a7f957e9",
+      "window-mosaic.css": "d5f2abaeab29bdf1ee96a6f47db679369edb9820075d7b467aadbcdbff2d0ec2",
+      "assets/window-mosaic.webp": "29f63753ffb90d749bf55d6d183eb771306382232b8ebf6320791c2f82275272"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-window-mosaic",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#ink",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "ink"
+      }
+    },
+    {
+      "selector": "#mirror",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "mirror",
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#window",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "window",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#window",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "window",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Twenty panes start cream. Every click snapshots array and writes selected ink; Mirror reflects horizontally within row, center column writes same pane only. Toggle applies future strokes, does not transform existing. Clear snapshots then empties, Undo restores previous incl Clear. No real glasswork or manufacture."
+}
