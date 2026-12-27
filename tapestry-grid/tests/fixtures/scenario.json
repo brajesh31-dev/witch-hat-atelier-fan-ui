@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "tapestry-grid",
+  "sourceSha256": "6953756a04d29d339d77bb892d0b801c8f4c9cf1161c275c445e6d675d33e581",
+  "scenario": "Twenty-five boolean decorative cells; click toggles one, computes each row/column total and total stitches. Clear resets, no undo or export. No actual textile, equipment or crafting procedures.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 STITCHES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Stitch 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#counts",
+          "expected": "Rows: 1 / 0 / 0 / 0 / 0 · Columns: 1 / 0 / 0 / 0 / 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Stitch 6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#counts",
+          "expected": "Rows: 1 / 1 / 0 / 0 / 0 · Columns: 2 / 0 / 0 / 0 / 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Stitch 1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STITCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STITCHES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
