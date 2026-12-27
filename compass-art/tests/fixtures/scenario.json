@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "compass-art",
+  "sourceSha256": "f3114a0aa1ee4445f4e54809975a62eb982cde0a43cfcad426e7d886c3592711",
+  "scenario": "Native circle count/radial line count/rotation rebuild purely decorative concentric circles and radial lines. Summary exact counts, rotation affects illustration only. No compass reading, targeting, navigation, real instrument or engineering.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 CIRCLES / 8 LINES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#circles",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 CIRCLES / 8 LINES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#lines",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 CIRCLES / 12 LINES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rotate",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 CIRCLES / 12 LINES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
