@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-border-drawing",
   "version": "0.1.0",
   "description": "Design a decorative parchment border with adjustable repeated motif, spacing and ink color.",
