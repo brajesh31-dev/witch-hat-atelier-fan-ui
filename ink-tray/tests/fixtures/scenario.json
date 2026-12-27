@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "ink-tray",
+  "sourceSha256": "7b772c17802a6f34a99af3ece81610f23ff6bd63c2bcdfd0a29e2fa651c152e6",
+  "scenario": "Eight fixed display slots; Add appends selected fictional color name, repeated shades allowed. Remove pops latest only, disabled empty; Add disabled at eight; Clear resets. No real chemistry, ink recipes, purchase or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/8 SWATCHES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/8 SWATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/8 SWATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#remove"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/8 SWATCHES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/8 SWATCHES"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
