@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-paper-strip",
   "version": "0.1.0",
   "description": "Calculate decorative paper-strip lengths, total used and leftover from a virtual sheet length.",
