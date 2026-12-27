@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-tapestry-grid",
   "version": "0.1.0",
   "description": "Toggle individual tapestry stitch cells and compare the resulting row and column counts.",
