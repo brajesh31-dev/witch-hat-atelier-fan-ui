@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-ink-tray",
   "version": "0.1.0",
   "description": "Allocate four fictional decorative ink swatches to an eight-slot tray; change selection, remove swatches and clear.",
