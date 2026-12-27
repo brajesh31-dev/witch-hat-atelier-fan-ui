@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-design-stamps",
   "version": "0.1.0",
   "description": "Place four original illustrated apprentice design cards into a framed storybook page, move or swap cards and undo each composition change.",
