@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "ink-blend",
+  "sourceSha256": "2a56f0bf98ad92ce32c5d2e375a7e6c670ad17cb79ef0d85a9d671fe4428454d",
+  "scenario": "Native two RGB colors and ratio blend arithmetic channels rounded independently, ratio is second color fraction; summary shows complementary percentages. Calculated HEX readonly field mirrors output, no script clipboard action. No physical ink mixing, chemical recipe or actual export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "50 / 50 %"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#first",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50 / 50 %"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#second",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#808080"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ratio",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#000000"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ratio",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#ffffff"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
