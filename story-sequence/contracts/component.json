@@ -1,0 +1,45 @@
+{
+  "component": "story-sequence",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-story-sequence",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "check": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sequence": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "check": "click: check exact goal",
+    "reset": "click: restore initial array/verdict"
+  },
+  "runtime": "story-sequence.js",
+  "illustration": "assets/story-sequence.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
