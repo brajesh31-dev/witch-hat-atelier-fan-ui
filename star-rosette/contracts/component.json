@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "star-rosette",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "star-rosette.js",
+    "style": "star-rosette.css",
+    "art": "assets/star-rosette.webp",
+    "sha256": {
+      "index.html": "47c1ffb077e34661584f4b9e35f8f587cd5969b73b3573fd5c8859f461fd2ba9",
+      "star-rosette.js": "8c62ff594832e6e1bdb98b8d4dcdfb83334e7b9eb740b92ee64ca7361a6b2cd0",
+      "star-rosette.css": "a95d1e9e85f90ef3a65731e530c04d70fb1cf785af1e786d9dd0a80bb2d52229",
+      "assets/star-rosette.webp": "d5b2ae0ec78b6e4f9fd7338a15ee35b46cd9746305f97996e89b969ccf53ad43"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-star-rosette",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#points",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "points",
+        "type": "range",
+        "min": "4",
+        "max": "16"
+      }
+    },
+    {
+      "selector": "#inner",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "inner",
+        "type": "range",
+        "min": "25",
+        "max": "90"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#rosette",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 260 260",
+        "id": "rosette",
+        "aria-label": "Decorative rosette"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native point count and inner radius rebuild ornamental SVG with twice outer point count vertices and backing circle. Inner radius changes shape not count. Pure decorative geometry, no actual star data, navigation or construction."
+}
