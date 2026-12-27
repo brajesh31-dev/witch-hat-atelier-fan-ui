@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-workshop-timetable",
   "version": "0.1.0",
   "description": "Book fictional workshop spaces at fixed times, prevent duplicate reservations and remove sessions.",
