@@ -1,0 +1,92 @@
+{
+  "component": "star-chart",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-star-chart",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "from": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ]
+    },
+    "to": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ]
+    },
+    "connect": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "chart": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 280 210",
+        "aria-label": "Decorative fictional star chart"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "from": "read first toy dot index",
+    "to": "read second toy dot index",
+    "connect": "click: append unique unordered pair",
+    "undo": "click: pop latest pair"
+  },
+  "runtime": "star-chart.js",
+  "illustration": "assets/star-chart.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
