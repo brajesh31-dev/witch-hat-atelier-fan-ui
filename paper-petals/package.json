@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-paper-petals",
   "version": "0.1.0",
   "description": "Construct a purely decorative fold pattern from adjustable petal count and size.",
