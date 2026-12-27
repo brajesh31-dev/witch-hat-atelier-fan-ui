@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-flower-repeat",
   "version": "0.1.0",
   "description": "Generate a decorative repeating flower motif in a grid with adjustable rows, columns and color.",
