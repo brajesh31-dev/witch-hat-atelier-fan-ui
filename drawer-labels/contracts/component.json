@@ -1,0 +1,63 @@
+{
+  "component": "drawer-labels",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-drawer-labels",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "tool": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Brushes",
+          "label": "Brushes"
+        },
+        {
+          "value": "Quills",
+          "label": "Quills"
+        },
+        {
+          "value": "Paper",
+          "label": "Paper"
+        },
+        {
+          "value": "Stamps",
+          "label": "Stamps"
+        }
+      ]
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "drawers": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "tool": "read selected symbolic tool on empty activation",
+    "reset": "click: clear all slots"
+  },
+  "runtime": "drawer-labels.js",
+  "illustration": "assets/drawer-labels.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
