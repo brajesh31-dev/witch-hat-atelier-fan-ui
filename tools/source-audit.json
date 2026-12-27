@@ -1,0 +1,1151 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "repo": "brajesh31-dev/witch-hat-atelier-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "b693631ed7bd269389edb67a910b995cb0e6eaa441caf73914c6f28b749910e2",
+  "umbrellaBaseName": "witch-hat-atelier-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "design-stamps",
+      "reasons": [
+        "CSS references excluded fan artwork assets/design-stamps.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "design-stamps/design-stamps.js": "522f618b93d10235a6eb2a100e28b1dc0a3028b5eb1006151f97639b9b598ec0",
+        "design-stamps/design-stamps.css": "675aacf041381c83414205ec9c0e23a069997f7eb3e1d4bbb9100bc5205978d2"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "atelier-note",
+      "baseName": "atelier-atelier-note",
+      "description": "Compose a friendly fictional atelier note with live preview, and download it as plain text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "to",
+          "element": "h2"
+        },
+        {
+          "id": "message",
+          "element": "p"
+        },
+        {
+          "id": "from",
+          "element": "p"
+        },
+        {
+          "id": "recipient",
+          "element": "input",
+          "value": "Recipient A",
+          "maxlength": "45"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "maxlength": "200",
+          "value": "Your flower sketch looks lovely."
+        },
+        {
+          "id": "sender",
+          "element": "input",
+          "value": "Sender A",
+          "maxlength": "45"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "atelier-note/atelier-note.js": "d82fc07fca1366eb3aa9f5e118decb1a6d3d07064e14755ad30f0f916af3c07b",
+        "atelier-note/atelier-note.css": "7c0ba1a562736ceb8d7cb5599950ffc6f15fd91d6a1b8026db66b2e879a84c7b"
+      }
+    },
+    {
+      "slug": "border-drawing",
+      "baseName": "atelier-border-drawing",
+      "description": "Design a decorative parchment border with adjustable repeated motif, spacing and ink color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "border-art",
+          "element": "svg",
+          "viewbox": "0 0 300 210",
+          "aria-label": "Decorative page frame"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "✿"
+            },
+            {
+              "value": "◆"
+            },
+            {
+              "value": "✦"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "3",
+          "max": "10"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#376b60"
+            },
+            {
+              "value": "#bb503d"
+            },
+            {
+              "value": "#a38650"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "border-drawing/border-drawing.js": "62075753de70dd8cd7e1a1ce119c5d23b917a5aeb741e7e17128b22b12a24d77",
+        "border-drawing/border-drawing.css": "346111f5563b3fd3f79bfcd5258a76de59e829ddef0d4b92d43acc1bd222317b"
+      }
+    },
+    {
+      "slug": "cloth-swatches",
+      "baseName": "atelier-cloth-swatches",
+      "description": "Compose a virtual textile swatch with adjustable plaid stripe width, color and orientation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cloth",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "4",
+          "max": "28"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#376b60"
+            },
+            {
+              "value": "#bb503d"
+            },
+            {
+              "value": "#b28e50"
+            }
+          ]
+        },
+        {
+          "id": "direction",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "90"
+            },
+            {
+              "value": "45"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cloth-swatches/cloth-swatches.js": "1c4e8293e9d0fc6a06adc912b842783ad11248d3f91fe313f319703a07cee20c",
+        "cloth-swatches/cloth-swatches.css": "ab9e471f35319ed5818874339ef75987c94ff70c60670fc471dd26cbc121016b"
+      }
+    },
+    {
+      "slug": "compass-art",
+      "baseName": "atelier-compass-art",
+      "description": "Draw purely decorative concentric circles and radial lines with an adjustable count and rotation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "compass",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative geometry"
+        },
+        {
+          "id": "circles",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "lines",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "3",
+          "max": "16"
+        },
+        {
+          "id": "rotate",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "180"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "compass-art/compass-art.js": "f3114a0aa1ee4445f4e54809975a62eb982cde0a43cfcad426e7d886c3592711",
+        "compass-art/compass-art.css": "fd7126c23ff0b26a29ea2150cd19b764f33a4a5bfa31f7e6c16c2f254c9635c6"
+      }
+    },
+    {
+      "slug": "drawer-labels",
+      "baseName": "atelier-drawer-labels",
+      "description": "Allocate fictional drawing tools to unique labeled drawers and release a drawer when needed.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "drawers",
+          "element": "div"
+        },
+        {
+          "id": "tool",
+          "element": "select",
+          "options": [
+            {
+              "value": "Brushes"
+            },
+            {
+              "value": "Quills"
+            },
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Stamps"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "drawer-labels/drawer-labels.js": "0e73cb15d14e21b9ccbb256cf7b227f2bd29019616ee5ea344706c3657dca449",
+        "drawer-labels/drawer-labels.css": "11e59484837a69e9a776560bdc4f6e05cc0800a9a1e165fdf3ccad8ad5f89316"
+      }
+    },
+    {
+      "slug": "flower-match",
+      "baseName": "atelier-flower-match",
+      "description": "Reveal two decorative flower cards, match four pairs and hide unmatched cards.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "matches",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-match/flower-match.js": "00101cc61dc1adc4c72ad242a5c53b11117fb6ef6132efbef8a6edc0480cf167",
+        "flower-match/flower-match.css": "c6ab39b23d853905d14a4dc104aea8059ccf3ee2b6fc006cf86bd20586306180"
+      }
+    },
+    {
+      "slug": "flower-repeat",
+      "baseName": "atelier-flower-repeat",
+      "description": "Generate a decorative repeating flower motif in a grid with adjustable rows, columns and color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flowers",
+          "element": "div"
+        },
+        {
+          "id": "rows",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "2",
+          "max": "6"
+        },
+        {
+          "id": "cols",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "6"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#376b60"
+            },
+            {
+              "value": "#bb503d"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-repeat/flower-repeat.js": "a7cb272515cb6f630342e81a989be82312d0fc9c94e7e7810896ba91b63e49cd",
+        "flower-repeat/flower-repeat.css": "5f579e1c7b9c9313cc4d0538c2d931097c080d675dc088d1cdc4ddd2ea56bec0"
+      }
+    },
+    {
+      "slug": "ink-blend",
+      "baseName": "atelier-ink-blend",
+      "description": "Blend two digital ink colors in adjustable proportions; preview the computed RGB color and put its hexadecimal value in a read-only field (no clipboard action).",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatch",
+          "element": "div"
+        },
+        {
+          "id": "hex",
+          "element": "p"
+        },
+        {
+          "id": "first",
+          "element": "input",
+          "type": "color",
+          "value": "#376b60"
+        },
+        {
+          "id": "second",
+          "element": "input",
+          "type": "color",
+          "value": "#bb503d"
+        },
+        {
+          "id": "ratio",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "copy",
+          "element": "input",
+          "readonly": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-blend/ink-blend.js": "2a56f0bf98ad92ce32c5d2e375a7e6c670ad17cb79ef0d85a9d671fe4428454d",
+        "ink-blend/ink-blend.css": "e9f1e711083d592b63dc84b316512d804bca4507278d11e1e95b176ded5fa889"
+      }
+    },
+    {
+      "slug": "ink-tray",
+      "baseName": "atelier-ink-tray",
+      "description": "Allocate four fictional decorative ink swatches to an eight-slot tray; change selection, remove swatches and clear.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "ink",
+          "element": "select",
+          "options": [
+            {
+              "value": "Forest"
+            },
+            {
+              "value": "Vermilion"
+            },
+            {
+              "value": "Ochre"
+            },
+            {
+              "value": "Ink blue"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-tray/ink-tray.js": "7b772c17802a6f34a99af3ece81610f23ff6bd63c2bcdfd0a29e2fa651c152e6",
+        "ink-tray/ink-tray.css": "c9d9d3793527eabb712ba484e12d3f75ea2df2310cc7546d0ec1347559bf87e7"
+      }
+    },
+    {
+      "slug": "lesson-cards",
+      "baseName": "atelier-lesson-cards",
+      "description": "Reorder fictional atelier lesson cards with move controls, track completed lessons and restore the initial order.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lessons",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lesson-cards/lesson-cards.js": "b665481fb1d40c32c70bf7d3a9331dd74559a84e26c342b0bdde9910245717f2",
+        "lesson-cards/lesson-cards.css": "346111f5563b3fd3f79bfcd5258a76de59e829ddef0d4b92d43acc1bd222317b"
+      }
+    },
+    {
+      "slug": "paper-maze",
+      "baseName": "atelier-paper-maze",
+      "description": "Guide a decorative paper marker through a tiny fictional maze, avoid blocked cells and count successful moves.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "maze",
+          "element": "div"
+        },
+        {
+          "id": "moves",
+          "element": "p"
+        },
+        {
+          "id": "up",
+          "element": "button"
+        },
+        {
+          "id": "down",
+          "element": "button"
+        },
+        {
+          "id": "left",
+          "element": "button"
+        },
+        {
+          "id": "right",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-maze/paper-maze.js": "5abef4bd05dcd2578234fd80b3f7c5040b4eeb5976fdd613a5146d3c52099ab4",
+        "paper-maze/paper-maze.css": "4e799ece1a88d9da35ebe2497e620fa5a9dec7f3c4b5bf7df28b89b7acb3a714"
+      }
+    },
+    {
+      "slug": "paper-petals",
+      "baseName": "atelier-paper-petals",
+      "description": "Construct a purely decorative fold pattern from adjustable petal count and size.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "petals",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative paper petals"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "range",
+          "value": "65",
+          "min": "30",
+          "max": "100"
+        },
+        {
+          "id": "alternate",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-petals/paper-petals.js": "f40428a03373f0f1a6c6cf7bfafbdd0e5edcb405562aa5ee4af03a5faa975b01",
+        "paper-petals/paper-petals.css": "9ebe9fc1474390579a580e2f0665f38453afc00c9cc7f84fedbb011e9ac7275a"
+      }
+    },
+    {
+      "slug": "paper-strip",
+      "baseName": "atelier-paper-strip",
+      "description": "Calculate decorative paper-strip lengths, total used and leftover from a virtual sheet length.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "strips",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "20",
+          "max": "100"
+        },
+        {
+          "id": "strip",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "5",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-strip/paper-strip.js": "0c516a8d35b85cb4da9c56b3eb4966a607eb8c92f6af3b9c10fe6dbed135e66e",
+        "paper-strip/paper-strip.css": "5f5ad7b83b083121201b4331ece4a6208c4b93b091f0e466ad15b7bd45903b5a"
+      }
+    },
+    {
+      "slug": "project-stages",
+      "baseName": "atelier-project-stages",
+      "description": "Advance fictional craft projects through sketch, ink and finished stages; undo the last transition.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "project-stages/project-stages.js": "16fc8707eb5062fca817e14bbf47667d51c2b0be659d46536bb2d2fc036fb2d9",
+        "project-stages/project-stages.css": "cf7fcc19ad7c40722c3da36cffbf3d85963af86c2bf8e95a010da4c20570069e"
+      }
+    },
+    {
+      "slug": "shape-turn",
+      "baseName": "atelier-shape-turn",
+      "description": "Rotate colorful geometric paper tiles to align all arrows upwards, track progress, and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shapes",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "shape-turn/shape-turn.js": "3fae13450682953d6adfc3824bde331b4b6dda1af41e83a78ece8e79b0323b35",
+        "shape-turn/shape-turn.css": "e2db6e8d6051b976ffd4cbf8dfcd76334d1e33c99747c2d164c5edbe3ddecfdb"
+      }
+    },
+    {
+      "slug": "stamp-library",
+      "baseName": "atelier-stamp-library",
+      "description": "Search fictional decorative stamp designs by motif and sort them by name or shape count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stamps",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "name"
+            },
+            {
+              "value": "count"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stamp-library/stamp-library.js": "c0e9a0fb6a9cc74d385af69bd6878c3702c3e2893c79522b8794b5d3cd3a6f40",
+        "stamp-library/stamp-library.css": "fd7126c23ff0b26a29ea2150cd19b764f33a4a5bfa31f7e6c16c2f254c9635c6"
+      }
+    },
+    {
+      "slug": "star-chart",
+      "baseName": "atelier-star-chart",
+      "description": "Connect decorative stars on a fictional star chart; prevent duplicate lines and undo the last connection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "chart",
+          "element": "svg",
+          "viewbox": "0 0 280 210",
+          "aria-label": "Decorative fictional star chart"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "connect",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-chart/star-chart.js": "ff155fa1dfad20865a4cb49204851cbd11c1d91d4141341d5723c33bc36a234d",
+        "star-chart/star-chart.css": "55cf6d7bb79063538560c1ed5e17e1f75a292ebbf27d0d4fe7d570382a0e0601"
+      }
+    },
+    {
+      "slug": "star-rosette",
+      "baseName": "atelier-star-rosette",
+      "description": "Draw a purely decorative symmetrical rosette with adjustable point count and radius.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rosette",
+          "element": "svg",
+          "viewbox": "0 0 260 260",
+          "aria-label": "Decorative rosette"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "4",
+          "max": "16"
+        },
+        {
+          "id": "inner",
+          "element": "input",
+          "type": "range",
+          "value": "55",
+          "min": "25",
+          "max": "90"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-rosette/star-rosette.js": "8c62ff594832e6e1bdb98b8d4dcdfb83334e7b9eb740b92ee64ca7361a6b2cd0",
+        "star-rosette/star-rosette.css": "a95d1e9e85f90ef3a65731e530c04d70fb1cf785af1e786d9dd0a80bb2d52229"
+      }
+    },
+    {
+      "slug": "story-sequence",
+      "baseName": "atelier-story-sequence",
+      "description": "Reorder a fictional art-making story from four mixed-up picture-caption cards and check the completed sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sequence",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "story-sequence/story-sequence.js": "07ffd8ef3baa7f4727efa07a7c81917ec8345db930764ae0cfaee853098635c5",
+        "story-sequence/story-sequence.css": "36a70e39fd365df69c65204c6d543aca4b7ed03fe85f970b563a2fc470996b3e"
+      }
+    },
+    {
+      "slug": "supply-ledger",
+      "baseName": "atelier-supply-ledger",
+      "description": "Track fictional craft points against a 60-point allowance, reject excess spending and undo transactions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "balance",
+          "element": "p"
+        },
+        {
+          "id": "ledger",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Parchment",
+          "maxlength": "40"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "60"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "supply-ledger/supply-ledger.js": "8ef79b39cc672922787b5261c667dd07d5ca553d8b9e0b94278d32ad0ad76b6e",
+        "supply-ledger/supply-ledger.css": "36a70e39fd365df69c65204c6d543aca4b7ed03fe85f970b563a2fc470996b3e"
+      }
+    },
+    {
+      "slug": "tapestry-grid",
+      "baseName": "atelier-tapestry-grid",
+      "description": "Toggle individual tapestry stitch cells and compare the resulting row and column counts.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tapestry",
+          "element": "div"
+        },
+        {
+          "id": "counts",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tapestry-grid/tapestry-grid.js": "6953756a04d29d339d77bb892d0b801c8f4c9cf1161c275c445e6d675d33e581",
+        "tapestry-grid/tapestry-grid.css": "a8c2e91f970203c8d01bacea5f4935ec4917483807c5ae00033ac71c97bd9fc6"
+      }
+    },
+    {
+      "slug": "tile-layout",
+      "baseName": "atelier-tile-layout",
+      "description": "Place four decorative paper tiles into a board, calculate the number matching a reference pattern and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "target",
+          "element": "div"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "tile",
+          "element": "select",
+          "options": [
+            {
+              "value": "✿"
+            },
+            {
+              "value": "✦"
+            },
+            {
+              "value": "◆"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tile-layout/tile-layout.js": "d1fa3fa982423cad742929cde043c08d95e3348a407bf6fe95b41b893f749c22",
+        "tile-layout/tile-layout.css": "7bfcf1d84ab617e347aebbf4a0ed49da9fbd79f060ab5ef67910203cb403fc3b"
+      }
+    },
+    {
+      "slug": "window-mosaic",
+      "baseName": "atelier-window-mosaic",
+      "description": "Paint a decorative geometric window grid; optionally mirror a stroke and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "window",
+          "element": "div"
+        },
+        {
+          "id": "ink",
+          "element": "select",
+          "options": [
+            {
+              "value": "#376b60"
+            },
+            {
+              "value": "#bb503d"
+            },
+            {
+              "value": "#bc9c55"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "window-mosaic/window-mosaic.js": "7444bb956c662007364490622c1dc38743a721abef2f670970af2261a7f957e9",
+        "window-mosaic/window-mosaic.css": "d5f2abaeab29bdf1ee96a6f47db679369edb9820075d7b467aadbcdbff2d0ec2"
+      }
+    },
+    {
+      "slug": "workshop-timetable",
+      "baseName": "atelier-workshop-timetable",
+      "description": "Book fictional workshop spaces at fixed times, prevent duplicate reservations and remove sessions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sessions",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Decorative paper craft",
+          "maxlength": "45"
+        },
+        {
+          "id": "room",
+          "element": "select",
+          "options": [
+            {
+              "value": "Window desk"
+            },
+            {
+              "value": "Garden desk"
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "element": "select",
+          "options": [
+            {
+              "value": "10:00"
+            },
+            {
+              "value": "11:00"
+            },
+            {
+              "value": "12:00"
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "workshop-timetable/workshop-timetable.js": "e468d25875dd0aa70a3362e0342abfd634e292d6840570ddc13c89e7548abdc6",
+        "workshop-timetable/workshop-timetable.css": "346111f5563b3fd3f79bfcd5258a76de59e829ddef0d4b92d43acc1bd222317b"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Atelier Note uses neutral fictional sender/recipient examples. Ink Blend read-only #copy field documented correctly, no clipboard access. All models are local paper crafts, geometric shapes, toy puzzles and fictional records, no real navigation, weapon, health, finance, bookings/messages/records or audio. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
