@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-petals",
+  "sourceSha256": "f40428a03373f0f1a6c6cf7bfafbdd0e5edcb405562aa5ee4af03a5faa975b01",
+  "scenario": "Native petal count/length and alternate checkbox rebuild decorative paths plus center circle, alt color parity only. Summary petal count, not center. No actual botanical identification, paper-folding procedure, equipment or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 PETALS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#alternate",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
