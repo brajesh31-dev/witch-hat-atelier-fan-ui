@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-story-sequence",
   "version": "0.1.0",
   "description": "Reorder a fictional art-making story from four mixed-up picture-caption cards and check the completed sequence.",
