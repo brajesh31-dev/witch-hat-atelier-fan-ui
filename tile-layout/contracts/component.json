@@ -1,0 +1,70 @@
+{
+  "component": "tile-layout",
+  "baseline": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "package": "@brajesh31-dev/atelier-tile-layout",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "tile": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "\u273f",
+          "label": "\u273f"
+        },
+        {
+          "value": "\u2726",
+          "label": "\u2726"
+        },
+        {
+          "value": "\u25c6",
+          "label": "\u25c6"
+        }
+      ]
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "target": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "tile": "read selected glyph on cell activation",
+    "undo": "click: restore board snapshot",
+    "reset": "click: clear slots/history"
+  },
+  "runtime": "tile-layout.js",
+  "illustration": "assets/tile-layout.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
