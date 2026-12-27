@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-repeat",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "flower-repeat.js",
+    "style": "flower-repeat.css",
+    "art": "assets/flower-repeat.webp",
+    "sha256": {
+      "index.html": "91d274c4de5cce099c747f9a3c01da3797b9d6f3c8a2589b1e12a7a1c584ede1",
+      "flower-repeat.js": "a7cb272515cb6f630342e81a989be82312d0fc9c94e7e7810896ba91b63e49cd",
+      "flower-repeat.css": "5f579e1c7b9c9313cc4d0538c2d931097c080d675dc088d1cdc4ddd2ea56bec0",
+      "assets/flower-repeat.webp": "ee5e7f99b5f00c67315b9996d0519b83377d037135b4d52b89e3dfcef82ac6d9"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-flower-repeat",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#rows",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "rows",
+        "type": "range",
+        "min": "2",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#cols",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "cols",
+        "type": "range",
+        "min": "2",
+        "max": "6"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "color"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#flowers",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "flowers",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Rows and columns derive CSS grid and repeated flower symbols alternating by flat index; chosen ink all symbols. Summary rows×columns. No real botany, physical production or exports."
+}
