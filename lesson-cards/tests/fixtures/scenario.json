@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "lesson-cards",
+  "scenario": "Source-specific Lesson Cards native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 COMPLETE"
+    },
+    {
+      "kind": "count",
+      "selector": "#lessons .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lessons .card:first-child button:last-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 COMPLETE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lessons .card:nth-child(2) button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 COMPLETE"
+        },
+        {
+          "kind": "text",
+          "selector": "#lessons .card:nth-child(2) button:last-child",
+          "expected": "Reopen Ink palette"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#lessons .card:nth-child(2) button:last-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 COMPLETE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lessons .card:first-child h3",
+          "expected": "1. Ink palette"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 COMPLETE"
+        }
+      ]
+    }
+  ]
+}
