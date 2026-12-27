@@ -1,4 +1,5 @@
 {
+  "private": true,
   "name": "@brajesh31-dev/atelier-tile-layout",
   "version": "0.1.0",
   "description": "Place four decorative paper tiles into a board, calculate the number matching a reference pattern and undo.",
