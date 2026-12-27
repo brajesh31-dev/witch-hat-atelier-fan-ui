@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "design-stamps",
+  "baselineCommit": "4a5b5df453b741182669342bd5923c78fac3d3ac",
+  "source": {
+    "entry": "index.html",
+    "script": "design-stamps.js",
+    "style": "design-stamps.css",
+    "art": "assets/design-stamps.webp",
+    "sha256": {
+      "index.html": "ef4918eb9cc3d3bb8108b683ac7e79cddd3d3caf06e7a49113b322ef72c01ac8",
+      "design-stamps.js": "522f618b93d10235a6eb2a100e28b1dc0a3028b5eb1006151f97639b9b598ec0",
+      "design-stamps.css": "675aacf041381c83414205ec9c0e23a069997f7eb3e1d4bbb9100bc5205978d2",
+      "assets/design-stamps.webp": "4aa27a876594f4c380716808f362aaf6837e6b2357c27775df4609445885d061"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/atelier-design-stamps",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#palette",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "palette",
+        "class": "palette"
+      }
+    },
+    {
+      "selector": "#page",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "page",
+        "class": "stamp-page"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#palette",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "palette",
+        "class": "palette"
+      }
+    },
+    {
+      "selector": "#page",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "page",
+        "class": "stamp-page"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed named illustrated stamp IDs, initial first plate slot occupied and second stamp selected. Place same slot no-op. Existing selected stamp moves by swapping target occupant back to its old slot; new selected stamp replaces target and displaced stamp no longer placed. Accepted moves and Clear snapshot array; Undo restores slot map only, not selected palette. Held named runtime and CSS fixed WebP. No real people or craft instructions."
+}
