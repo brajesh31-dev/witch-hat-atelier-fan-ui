@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "stamp-library",
+  "sourceSha256": "c0e9a0fb6a9cc74d385af69bd6878c3702c3e2893c79522b8794b5d3cd3a6f40",
+  "scenario": "Five fixed decorative tuples; lowercase untrimmed query matches title only, sort locale title or ascending shape count. Original list unchanged, zero results valid. No actual library, credentials, stamps or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 DESIGNS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "r"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 DESIGNS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "count"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#stamps .card:first-child",
+          "expected": "❧ Ribbon · 2 shapes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 DESIGNS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
