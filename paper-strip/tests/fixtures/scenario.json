@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "paper-strip",
+  "sourceSha256": "0c516a8d35b85cb4da9c56b3eb4966a607eb8c92f6af3b9c10fe6dbed135e66e",
+  "scenario": "Native virtual sheet and strip lengths derive floor division and remainder. One span per full strip plus optional leftover, width ratios illustrative. If strip longer than sheet, zero strips and sheet remainder; exact division no leftover span. No real physical cutting/material/engineering instructions.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "5 strips · 0 left"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1 strips · 8 left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#strip",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 strips · 20 left"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "2 strips · 0 left"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
