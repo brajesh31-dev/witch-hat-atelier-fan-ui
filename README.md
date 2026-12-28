@@ -35,35 +35,35 @@ The actual gallery categories:
 
 ## Components
 
-All source pages and 26 existing illustration references are preserved. Proposed package identities do not assert publication; Design Stamps remains source-only due fixed artwork and named runtime.
+All source pages and 26 existing illustration references are preserved. 24 individual original-code GitHub versions and the umbrella have been verified; Design Stamps remains source-only due fixed artwork and named runtime.
 
-| Group | Chapter and source art | Functional model | Proposed strict v0.1.0 |
+| Group | Chapter and source art | Functional model | Verified GitHub strict v0.1.0 |
 |---|---|---|---|
 | Studio | ![Existing Design Stamps illustration](design-stamps/assets/design-stamps.webp) [Design Stamps](design-stamps/) | Place four original illustrated apprentice design cards into a framed storybook page, move or swap cards and undo each composition change. | Source-only (fixed CSS art/named runtime) |
-| Studio | ![Existing Ink Tray illustration](ink-tray/assets/ink-tray.webp) [Ink Tray](ink-tray/) | Allocate four fictional decorative ink swatches to an eight-slot tray; change selection, remove swatches and clear. | @brajesh31-dev/atelier-ink-tray@0.1.0 candidate |
-| Studio | ![Existing Ink Blend illustration](ink-blend/assets/ink-blend.webp) [Ink Blend](ink-blend/) | Digital RGB interpolation and readonly hex field for manual copying; no clipboard API or actual ink chemistry. | @brajesh31-dev/atelier-ink-blend@0.1.0 candidate |
-| Studio | ![Existing Border Drawing illustration](border-drawing/assets/border-drawing.webp) [Border Drawing](border-drawing/) | Design a decorative parchment border with adjustable repeated motif, spacing and ink color. | @brajesh31-dev/atelier-border-drawing@0.1.0 candidate |
-| Studio | ![Existing Paper Strip illustration](paper-strip/assets/paper-strip.webp) [Paper Strip](paper-strip/) | Calculate decorative paper-strip lengths, total used and leftover from a virtual sheet length. | @brajesh31-dev/atelier-paper-strip@0.1.0 candidate |
-| Studio | ![Existing Stamp Library illustration](stamp-library/assets/stamp-library.webp) [Stamp Library](stamp-library/) | Search fictional decorative stamp designs by motif and sort them by name or shape count. | @brajesh31-dev/atelier-stamp-library@0.1.0 candidate |
-| Studio | ![Existing Cloth Swatches illustration](cloth-swatches/assets/cloth-swatches.webp) [Cloth Swatches](cloth-swatches/) | Compose a virtual textile swatch with adjustable plaid stripe width, color and orientation. | @brajesh31-dev/atelier-cloth-swatches@0.1.0 candidate |
-| Geometry | ![Existing Star Rosette illustration](star-rosette/assets/star-rosette.webp) [Star Rosette](star-rosette/) | Draw a purely decorative symmetrical rosette with adjustable point count and radius. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-star-rosette@0.1.0 candidate |
-| Geometry | ![Existing Flower Repeat illustration](flower-repeat/assets/flower-repeat.webp) [Flower Repeat](flower-repeat/) | Generate a decorative repeating flower motif in a grid with adjustable rows, columns and color. | @brajesh31-dev/atelier-flower-repeat@0.1.0 candidate |
-| Geometry | ![Existing Window Mosaic illustration](window-mosaic/assets/window-mosaic.webp) [Window Mosaic](window-mosaic/) | Paint a decorative geometric window grid; optionally mirror a stroke and undo. | @brajesh31-dev/atelier-window-mosaic@0.1.0 candidate |
-| Geometry | ![Existing Compass Art illustration](compass-art/assets/compass-art.webp) [Compass Art](compass-art/) | Draw purely decorative concentric circles and radial lines with an adjustable count and rotation. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-compass-art@0.1.0 candidate |
-| Geometry | ![Existing Paper Petals illustration](paper-petals/assets/paper-petals.webp) [Paper Petals](paper-petals/) | Construct a purely decorative fold pattern from adjustable petal count and size. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-paper-petals@0.1.0 candidate |
-| Geometry | ![Existing Tapestry Grid illustration](tapestry-grid/assets/tapestry-grid.webp) [Tapestry Grid](tapestry-grid/) | Toggle individual tapestry stitch cells and compare the resulting row and column counts. | @brajesh31-dev/atelier-tapestry-grid@0.1.0 candidate |
-| Workshop | ![Existing Lesson Cards illustration](lesson-cards/assets/lesson-cards.webp) [Lesson Cards](lesson-cards/) | Reorder fictional atelier lesson cards with move controls, track completed lessons and restore the initial order. | @brajesh31-dev/atelier-lesson-cards@0.1.0 candidate |
-| Workshop | ![Existing Supply Ledger illustration](supply-ledger/assets/supply-ledger.webp) [Supply Ledger](supply-ledger/) | Track fictional craft points against a 60-point allowance, reject excess spending and undo transactions. | @brajesh31-dev/atelier-supply-ledger@0.1.0 candidate |
-| Workshop | ![Existing Project Stages illustration](project-stages/assets/project-stages.webp) [Project Stages](project-stages/) | Advance fictional craft projects through sketch, ink and finished stages; undo the last transition. | @brajesh31-dev/atelier-project-stages@0.1.0 candidate |
-| Workshop | ![Existing Drawer Labels illustration](drawer-labels/assets/drawer-labels.webp) [Drawer Labels](drawer-labels/) | Allocate fictional drawing tools to unique labeled drawers and release a drawer when needed. | @brajesh31-dev/atelier-drawer-labels@0.1.0 candidate |
-| Workshop | ![Existing Atelier Note illustration](atelier-note/assets/atelier-note.webp) [Atelier Note](atelier-note/) | Generic fictional recipient/body/sender preview, no actual sending or export. | @brajesh31-dev/atelier-atelier-note@0.1.0 candidate |
-| Workshop | ![Existing Workshop Timetable illustration](workshop-timetable/assets/workshop-timetable.webp) [Workshop Timetable](workshop-timetable/) | Book fictional workshop spaces at fixed times, prevent duplicate reservations and remove sessions. | @brajesh31-dev/atelier-workshop-timetable@0.1.0 candidate |
-| Puzzles | ![Existing Tile Layout illustration](tile-layout/assets/tile-layout.webp) [Tile Layout](tile-layout/) | Six decorative paper target slots with overwrite and snapshot Undo. | @brajesh31-dev/atelier-tile-layout@0.1.0 candidate |
-| Puzzles | ![Existing Paper Maze illustration](paper-maze/assets/paper-maze.webp) [Paper Maze](paper-maze/) | Guide a decorative paper marker through a tiny fictional maze, avoid blocked cells and count successful moves. | @brajesh31-dev/atelier-paper-maze@0.1.0 candidate |
-| Puzzles | ![Existing Shape Turn illustration](shape-turn/assets/shape-turn.webp) [Shape Turn](shape-turn/) | Rotate colorful geometric paper tiles to align all arrows upwards, track progress, and reset. | @brajesh31-dev/atelier-shape-turn@0.1.0 candidate |
-| Puzzles | ![Existing Flower Match illustration](flower-match/assets/flower-match.webp) [Flower Match](flower-match/) | Reveal two decorative flower cards, match four pairs and hide unmatched cards. | @brajesh31-dev/atelier-flower-match@0.1.0 candidate |
-| Puzzles | ![Existing Star Chart illustration](star-chart/assets/star-chart.webp) [Star Chart](star-chart/) | Connect decorative stars on a fictional star chart; prevent duplicate lines and undo the last connection. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-star-chart@0.1.0 candidate |
-| Puzzles | ![Existing Story Sequence illustration](story-sequence/assets/story-sequence.webp) [Story Sequence](story-sequence/) | Reorder a fictional art-making story from four mixed-up picture-caption cards and check the completed sequence. | @brajesh31-dev/atelier-story-sequence@0.1.0 candidate |
+| Studio | ![Existing Ink Tray illustration](ink-tray/assets/ink-tray.webp) [Ink Tray](ink-tray/) | Allocate four fictional decorative ink swatches to an eight-slot tray; change selection, remove swatches and clear. | @brajesh31-dev/atelier-ink-tray@0.1.0 (GitHub verified) |
+| Studio | ![Existing Ink Blend illustration](ink-blend/assets/ink-blend.webp) [Ink Blend](ink-blend/) | Digital RGB interpolation and readonly hex field for manual copying; no clipboard API or actual ink chemistry. | @brajesh31-dev/atelier-ink-blend@0.1.0 (GitHub verified) |
+| Studio | ![Existing Border Drawing illustration](border-drawing/assets/border-drawing.webp) [Border Drawing](border-drawing/) | Design a decorative parchment border with adjustable repeated motif, spacing and ink color. | @brajesh31-dev/atelier-border-drawing@0.1.0 (GitHub verified) |
+| Studio | ![Existing Paper Strip illustration](paper-strip/assets/paper-strip.webp) [Paper Strip](paper-strip/) | Calculate decorative paper-strip lengths, total used and leftover from a virtual sheet length. | @brajesh31-dev/atelier-paper-strip@0.1.0 (GitHub verified) |
+| Studio | ![Existing Stamp Library illustration](stamp-library/assets/stamp-library.webp) [Stamp Library](stamp-library/) | Search fictional decorative stamp designs by motif and sort them by name or shape count. | @brajesh31-dev/atelier-stamp-library@0.1.0 (GitHub verified) |
+| Studio | ![Existing Cloth Swatches illustration](cloth-swatches/assets/cloth-swatches.webp) [Cloth Swatches](cloth-swatches/) | Compose a virtual textile swatch with adjustable plaid stripe width, color and orientation. | @brajesh31-dev/atelier-cloth-swatches@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Star Rosette illustration](star-rosette/assets/star-rosette.webp) [Star Rosette](star-rosette/) | Draw a purely decorative symmetrical rosette with adjustable point count and radius. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-star-rosette@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Flower Repeat illustration](flower-repeat/assets/flower-repeat.webp) [Flower Repeat](flower-repeat/) | Generate a decorative repeating flower motif in a grid with adjustable rows, columns and color. | @brajesh31-dev/atelier-flower-repeat@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Window Mosaic illustration](window-mosaic/assets/window-mosaic.webp) [Window Mosaic](window-mosaic/) | Paint a decorative geometric window grid; optionally mirror a stroke and undo. | @brajesh31-dev/atelier-window-mosaic@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Compass Art illustration](compass-art/assets/compass-art.webp) [Compass Art](compass-art/) | Draw purely decorative concentric circles and radial lines with an adjustable count and rotation. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-compass-art@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Paper Petals illustration](paper-petals/assets/paper-petals.webp) [Paper Petals](paper-petals/) | Construct a purely decorative fold pattern from adjustable petal count and size. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-paper-petals@0.1.0 (GitHub verified) |
+| Geometry | ![Existing Tapestry Grid illustration](tapestry-grid/assets/tapestry-grid.webp) [Tapestry Grid](tapestry-grid/) | Toggle individual tapestry stitch cells and compare the resulting row and column counts. | @brajesh31-dev/atelier-tapestry-grid@0.1.0 (GitHub verified) |
+| Workshop | ![Existing Lesson Cards illustration](lesson-cards/assets/lesson-cards.webp) [Lesson Cards](lesson-cards/) | Reorder fictional atelier lesson cards with move controls, track completed lessons and restore the initial order. | @brajesh31-dev/atelier-lesson-cards@0.1.0 (GitHub verified) |
+| Workshop | ![Existing Supply Ledger illustration](supply-ledger/assets/supply-ledger.webp) [Supply Ledger](supply-ledger/) | Track fictional craft points against a 60-point allowance, reject excess spending and undo transactions. | @brajesh31-dev/atelier-supply-ledger@0.1.0 (GitHub verified) |
+| Workshop | ![Existing Project Stages illustration](project-stages/assets/project-stages.webp) [Project Stages](project-stages/) | Advance fictional craft projects through sketch, ink and finished stages; undo the last transition. | @brajesh31-dev/atelier-project-stages@0.1.0 (GitHub verified) |
+| Workshop | ![Existing Drawer Labels illustration](drawer-labels/assets/drawer-labels.webp) [Drawer Labels](drawer-labels/) | Allocate fictional drawing tools to unique labeled drawers and release a drawer when needed. | @brajesh31-dev/atelier-drawer-labels@0.1.0 (GitHub verified) |
+| Workshop | ![Existing Atelier Note illustration](atelier-note/assets/atelier-note.webp) [Atelier Note](atelier-note/) | Generic fictional recipient/body/sender preview, no actual sending or export. | @brajesh31-dev/atelier-atelier-note@0.1.0 (GitHub verified) |
+| Workshop | ![Existing Workshop Timetable illustration](workshop-timetable/assets/workshop-timetable.webp) [Workshop Timetable](workshop-timetable/) | Book fictional workshop spaces at fixed times, prevent duplicate reservations and remove sessions. | @brajesh31-dev/atelier-workshop-timetable@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Tile Layout illustration](tile-layout/assets/tile-layout.webp) [Tile Layout](tile-layout/) | Six decorative paper target slots with overwrite and snapshot Undo. | @brajesh31-dev/atelier-tile-layout@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Paper Maze illustration](paper-maze/assets/paper-maze.webp) [Paper Maze](paper-maze/) | Guide a decorative paper marker through a tiny fictional maze, avoid blocked cells and count successful moves. | @brajesh31-dev/atelier-paper-maze@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Shape Turn illustration](shape-turn/assets/shape-turn.webp) [Shape Turn](shape-turn/) | Rotate colorful geometric paper tiles to align all arrows upwards, track progress, and reset. | @brajesh31-dev/atelier-shape-turn@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Flower Match illustration](flower-match/assets/flower-match.webp) [Flower Match](flower-match/) | Reveal two decorative flower cards, match four pairs and hide unmatched cards. | @brajesh31-dev/atelier-flower-match@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Star Chart illustration](star-chart/assets/star-chart.webp) [Star Chart](star-chart/) | Connect decorative stars on a fictional star chart; prevent duplicate lines and undo the last connection. Pure decorative graphics only, no actual orientation, navigation or targeting. | @brajesh31-dev/atelier-star-chart@0.1.0 (GitHub verified) |
+| Puzzles | ![Existing Story Sequence illustration](story-sequence/assets/story-sequence.webp) [Story Sequence](story-sequence/) | Reorder a fictional art-making story from four mixed-up picture-caption cards and check the completed sequence. | @brajesh31-dev/atelier-story-sequence@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -281,7 +281,7 @@ flowchart TD
   D --> E[Fictional local state]
   E --> F[Text, CSS or decorative SVG]
   E --> G[Optional local file definition]
-  H[Strict candidate archive] --> I[Actual installed JS and CSS]
+  H[Strict original-code archive] --> I[Actual installed JS and CSS]
   I --> J[Compatible isolated host document]
   J --> K[Exact response bytes and state evidence]
 ```
@@ -290,13 +290,13 @@ Strict consumers supply their own compatible labels, IDs, cleared visuals and lo
 
 ## Strict distribution
 
-Baseline 4a5b5df453b741182669342bd5923c78fac3d3ac. This audit establishes no historical release or registry availability; original manifest version is not publication. Private source guards are planned for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not candidate proof.
+Baseline 4a5b5df453b741182669342bd5923c78fac3d3ac. This audit establishes no historical release or registry availability; original manifest version is not publication. Private source guards are enabled for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not strict original-code distribution proof.
 
-Proposed strict v0.1.0: 24 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/witch-hat-atelier-fan-ui; Design Stamps held source-only because of fixed artwork and named runtime. Atelier Note generic host values should be neutral. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) imply 25 identities each, 75 offline archive variants once built and verified (50 npm forms and 25 GitHub form). Public npm staging deferred.
+Verified GitHub strict v0.1.0: 24 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/witch-hat-atelier-fan-ui; Design Stamps held source-only because of fixed artwork and named runtime. Atelier Note generic host values should be neutral. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) contain 25 identities each, 75 offline-verified archive variants (50 npm forms and 25 GitHub form). Public npm staging deferred.
 
 Strict packages omit HTML, all source or neutral replacement art, examples, new source-side types, named franchise values, media/audio/tools/dependencies. Allow exact original eligible scripts/styles, approved code-focused docs/license/metadata only.
 
-When an actual verified archive exists, install in isolated consumer:
+For a verified release archive, install in isolated consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -308,7 +308,7 @@ Existing suite defines all 25 chapters at 930, 390 and 320 CSS pixels (75 cases)
 
     TEST_ONLY=ink-blend,tapestry-grid,tile-layout node tools/test-components.cjs
 
-Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Do not claim source/browser, Pages, CodeQL/advisory, release or package verification from documentation. See [Testing](docs/TESTING.md).
+Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict code-only archive verification. Separate hosted verification and actual registry/release evidence are recorded below. See [Testing](docs/TESTING.md).
 
 Native labels and focus-visible styles, text count/validation, keyboard controls and reduced motion require actual review. Rebuilt design cards, lesson rows, mosaic cells and puzzle controls may replace focused nodes; test after updates. Decorative geometry and toy point/count models are not real engineering, finance or navigation guidance. No certification. See [Accessibility](docs/ACCESSIBILITY.md).
 
@@ -317,10 +317,20 @@ Native labels and focus-visible styles, text count/validation, keyboard controls
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Native source and strict host |
-| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict candidate and independent evidence |
+| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict original-code and independent evidence |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native state and remaining limits |
 | [Security](SECURITY.md), [Privacy](PRIVACY.md) | Private reports and synthetic local data |
 | [Design](DESIGN.md), [Notice](NOTICE.md), [License](LICENSE) | Rights and design |
 | [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md), [Conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md) | Meaningful maintenance |
 
 No actual records, commerce, finances, health advice, reservations, communications, weapon engineering, navigation, targeting, music/audio or file export performed by this audit.
+
+## Verified distribution
+
+The [release inventory](docs/STAGING-INVENTORY.md) records 25 public GitHub package versions and named prereleases (24 controls plus umbrella) with 75 matching release attachments; 50 npm scope-specific archives are prepared offline, not submitted.
+
+    npm install @brajesh31-dev/witch-hat-atelier-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+### Public versioned downloads
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui/releases/download/v0.1.0/brajesh31-dev-witch-hat-atelier-fan-ui-0.1.0.tgz) · [Ink Blend v0.1.0 archive](https://github.com/brajesh31-dev/witch-hat-atelier-fan-ui/releases/download/ink-blend-v0.1.0/brajesh31-dev-atelier-ink-blend-0.1.0.tgz). Both downloaded without authentication, matched their recorded SHA-256, and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; use versioned release links rather than Latest for previews.
